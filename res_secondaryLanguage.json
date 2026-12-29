@@ -371,6 +371,98 @@
           "name": "Jira"
         }
       ]
+    },
+    {
+      "title": "Eterlog",
+      "startDate": "2026",
+      "description": "Дигитална платформа за възпоменания в памет на близките — онлайн некролози с биография, снимки и локация на гроба, QR кодове за надгробни плочи, виртуални свещи, съболезнования и търсещ се регистър. Многоезично PWA (12 езика) с React, TypeScript, Supabase и Cloudflare Workers, включително SSR/prerender SEO метаданни, Stripe плащания и AI инструменти за съдържание.",
+      "images": [
+        "images/portfolio/eterlog/p1.png",
+        "images/portfolio/eterlog/p2.png"
+      ],
+      "url": "https://eterlog.com",
+      "technologies": [
+        {
+          "class": "devicon-react-original",
+          "name": "React"
+        },
+        {
+          "class": "devicon-typescript-plain",
+          "name": "TypeScript"
+        },
+        {
+          "class": "devicon-vite-original",
+          "name": "Vite"
+        },
+        {
+          "class": "devicon-supabase-original",
+          "name": "Supabase"
+        },
+        {
+          "class": "devicon-cloudflare-plain",
+          "name": "Cloudflare Workers"
+        }
+      ]
+    },
+    {
+      "title": "Schedaira",
+      "startDate": "2026",
+      "description": "AI асистент за резервации за салони, студиа и услуги. Отговаря автоматично на клиенти 24/7 във Facebook Messenger, Instagram и Viber, намира свободни часове, записва срещи, изпраща напомняния и следи резервациите и приходите, с публично търсене на салони и многоезични SEO страници. React + TypeScript PWA върху Supabase и Cloudflare с AI чат и Stripe абонаменти.",
+      "images": [
+        "images/portfolio/schedaira/p1.png",
+        "images/portfolio/schedaira/p2.png"
+      ],
+      "url": "https://schedaira.com",
+      "technologies": [
+        {
+          "class": "devicon-react-original",
+          "name": "React"
+        },
+        {
+          "class": "devicon-typescript-plain",
+          "name": "TypeScript"
+        },
+        {
+          "class": "devicon-vite-original",
+          "name": "Vite"
+        },
+        {
+          "class": "devicon-supabase-original",
+          "name": "Supabase"
+        },
+        {
+          "class": "devicon-cloudflare-plain",
+          "name": "Cloudflare Workers"
+        }
+      ]
+    },
+    {
+      "title": "CarPoint.bg",
+      "startDate": "2026",
+      "description": "Онлайн магазин за автоаксесоари, авточасти, консумативи и инструменти за българския пазар — хиляди продукти в 10 категории, търсене, любими, количка и акаунт, поръчки през Viber, безплатна доставка и PWA приложение. Изграден с Next.js App Router, React, TypeScript и Tailwind CSS, със server-side рендиране на продуктовия каталог, SEO метаданни, аналитика и мобилно ориентиран дизайн.",
+      "images": [
+        "images/portfolio/carpoint/p1.png",
+        "images/portfolio/carpoint/p2.png"
+      ],
+      "url": "https://carpoint.bg",
+      "technologies": [
+        {
+          "class": "devicon-nextjs-original",
+          "name": "Next.js"
+        },
+        {
+          "class": "devicon-react-original",
+          "name": "React"
+        },
+        {
+          "class": "devicon-typescript-plain",
+          "name": "TypeScript"
+        },
+        {
+          "class": "devicon-tailwindcss-original",
+          "name": "Tailwind CSS"
+        }
+      ]
     }
   ],
   "experience": [
