@@ -291,7 +291,7 @@
     },
     {
       "title": "Обществен транспорт — Варна",
-      "startDate": "2023",
+      "startDate": "2026",
       "description": "Модернизация на софтуера за обществения транспорт във Варна с Амексис — пътнически потоци, операторски инструменти и интеграции към устойчиви .NET услуги, PostgreSQL и Scrum/refinement в голям разпределен екип.",
       "images": [
         "images/portfolio/pt-varna/varna-web-portal.png",
@@ -335,7 +335,7 @@
     },
     {
       "title": "Система билети БДЖ",
-      "startDate": "2024",
+      "startDate": "2026",
       "description": "Пълен стек към железопътната билетна система на БДЖ — нови канали за продажби, бизнес правила и регресионно безопасни релизи с QA и Scrum refinement върху .NET, SQL и PostgreSQL на Амексис.",
       "images": [
         "images/portfolio/placeholder.svg"

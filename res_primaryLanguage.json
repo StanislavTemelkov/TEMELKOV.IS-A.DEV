@@ -291,7 +291,7 @@
     },
     {
       "title": "Public transport — Varna",
-      "startDate": "2023",
+      "startDate": "2026",
       "description": "Amexis modernization of municipal transport software for Varna—passenger journeys, operator consoles and integrations with resilient .NET services, PostgreSQL estates and Scrum/refinement rituals across a scaled international team.",
       "images": [
         "images/portfolio/pt-varna/varna-web-portal.png",
@@ -335,7 +335,7 @@
     },
     {
       "title": "BDZ ticketing system",
-      "startDate": "2024",
+      "startDate": "2026",
       "description": "Full-stack contributions on Bulgarian State Railways (BDZ) ticketing—channel expansion, pricing and inventory rules, and regression-safe releases while pairing with QA through Scrum refinements on Amexis’ .NET, SQL and PostgreSQL stack.",
       "images": [
         "images/portfolio/placeholder.svg"
