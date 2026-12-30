@@ -378,7 +378,9 @@
       "description": "Digital memorial platform for preserving the memory of loved ones—online obituaries with biography, photos and grave location, QR codes for headstones, virtual candles, condolences and a searchable registry. Built as a multilingual (12 languages) PWA with React, TypeScript, Supabase and Cloudflare Workers, including SSR/prerendered SEO metadata, Stripe payments and AI-assisted content tools.",
       "images": [
         "images/portfolio/eterlog/p1.png",
-        "images/portfolio/eterlog/p2.png"
+        "images/portfolio/eterlog/p2.png",
+        "images/portfolio/eterlog/p3.png",
+        "images/portfolio/eterlog/p4.png"
       ],
       "url": "https://eterlog.com",
       "technologies": [
@@ -410,7 +412,9 @@
       "description": "AI-powered scheduling and booking assistant for salons, studios and service businesses. Automatically answers clients 24/7 in Facebook Messenger, Instagram and Viber, finds free slots, books appointments, sends reminders and tracks reservations and revenue, with a public salon search and multilingual SEO pages. Built as a React + TypeScript PWA on Supabase and Cloudflare with AI chat and Stripe subscriptions.",
       "images": [
         "images/portfolio/schedaira/p1.png",
-        "images/portfolio/schedaira/p2.png"
+        "images/portfolio/schedaira/p2.png",
+        "images/portfolio/schedaira/p3.png",
+        "images/portfolio/schedaira/p4.png"
       ],
       "url": "https://schedaira.com",
       "technologies": [
@@ -442,7 +446,9 @@
       "description": "Online store for car accessories, parts, consumables and tools for the Bulgarian market—thousands of products across 10 categories, search, wishlist, cart and account, Viber ordering, free-shipping thresholds and a PWA install experience. Built with Next.js App Router, React, TypeScript and Tailwind CSS, with a server-rendered product catalog, SEO metadata, analytics and a responsive mobile-first storefront.",
       "images": [
         "images/portfolio/carpoint/p1.png",
-        "images/portfolio/carpoint/p2.png"
+        "images/portfolio/carpoint/p2.png",
+        "images/portfolio/carpoint/p3.png",
+        "images/portfolio/carpoint/p4.png"
       ],
       "url": "https://carpoint.bg",
       "technologies": [
